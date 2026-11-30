@@ -10,6 +10,8 @@ https://github.com/ViselBrx/DarkFantasy-Extension.git
  - https://open-vsx.org/extension/dark-fantasy-theme/dark-fantasy-theme - https://marketplace.visualstudio.com/items?itemName=dark-fantasy-theme.dark-fantasy-theme
 https://github.com/Zenkai-Team/Zenkai-Extension.git
  - https://open-vsx.org/extension/zenkai/zenkai-vscode-extension - https://marketplace.visualstudio.com/items?itemName=Zenkai.zenkai-vscode-extension
+https://github.com/ViselBrx/VinlandSaga-Theme.git
+ - https://open-vsx.org/extension/vinlandsagatheme/vinland-saga-theme - https://marketplace.visualstudio.com/items?itemName=vinlandsagatheme.vinland-saga-theme
 
 flutter 
 
