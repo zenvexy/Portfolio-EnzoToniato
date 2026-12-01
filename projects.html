@@ -3,12 +3,49 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Arquivo de projetos de Enzo Toniato."><title>Arquivo — Enzo Toniato</title>
-  <link rel="icon" type="image/jpeg" href="assets/logo.jpg"><link rel="stylesheet" href="styles/style.css">
+  <link rel="icon" type="image/jpeg" href="assets/icon.jpg"><link rel="stylesheet" href="styles/style.css">
 </head>
 <body data-theme="ink" class="archive-page" id="top">
   <a class="skip-link" href="#conteudo" data-i18n="skip">Ir para o conteúdo</a>
   <div class="page-frame" aria-hidden="true"></div>
-  <header class="masthead"><a class="wordmark" href="index.html">ET<span>_</span></a><a class="back-link" href="index.html" data-i18n="archive.back">← Voltar ao início</a><div class="theme-switcher"><button data-theme-option="ink">01</button><button data-theme-option="paper">02</button><button data-theme-option="stripe">03</button></div><div class="language-switcher" aria-label="Escolher idioma"><button data-language="pt">PT</button><button data-language="en">EN</button></div></header>
+  <svg class="aura-filters" width="0" height="0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="tao-distortion" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" x="-48" y="-128" width="272" height="448" color-interpolation-filters="sRGB">
+        <!-- Seamless noise moves upward at 24 units/s; the wrap samples identical pixels. -->
+        <feTurbulence type="fractalNoise" baseFrequency=".0234375 .0390625" numOctaves="3" seed="12" stitchTiles="stitch" x="0" y="0" width="128" height="128" result="noise-tile"/>
+        <feTile in="noise-tile" x="-48" y="-128" width="272" height="448" result="noise-field"/>
+        <feOffset in="noise-field" dx="0" dy="0" x="-48" y="-128" width="272" height="448" result="flow-noise">
+          <animate attributeName="dy" from="0" to="-128" dur="5.333333333s" calcMode="linear" repeatCount="indefinite"/>
+        </feOffset>
+        <feDisplacementMap in="SourceGraphic" in2="flow-noise" scale="22" xChannelSelector="R" yChannelSelector="G" result="distorted"/>
+        <feColorMatrix in="flow-noise" type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 3.6 0 0 0 -1.15" result="smoke-density"/>
+        <feComposite in="distorted" in2="smoke-density" operator="in"/>
+        <feGaussianBlur stdDeviation=".9" result="smoke-detail"/>
+        <feGaussianBlur in="smoke-detail" stdDeviation="2.8"/>
+        <feComponentTransfer result="smoke-mist"><feFuncA type="linear" slope=".45"/></feComponentTransfer>
+        <feMerge><feMergeNode in="smoke-mist"/><feMergeNode in="smoke-detail"/></feMerge>
+      </filter>
+    </defs>
+  </svg>
+  <header class="masthead"><a class="wordmark" href="index.html" aria-label="Enzo Toniato - Inicio"><span class="wordmark-aura" aria-hidden="true">
+        <svg class="smoke-svg" viewBox="0 0 176 152" preserveAspectRatio="none" focusable="false">
+          <g class="smoke-cloud smoke-cloud--white">
+            <rect x="28" y="24" width="120" height="104" rx="24" stroke-width="13" opacity=".65"/>
+            <path d="M98 27C76 10 47 12 32 30C14 50 34 58 22 78C10 98 31 125 64 131" stroke-width="15.5" opacity=".9"/>
+            <path d="M57 27C26 25 44 48 29 58S20 105 46 120" stroke-width="10" opacity=".65"/>
+          </g>
+          <g class="smoke-cloud smoke-cloud--black">
+            <path d="M77 26C101 12 145 17 151 40C164 59 146 70 157 87C173 115 137 139 109 129" stroke-width="15.5" opacity=".9"/>
+            <path d="M120 25C157 31 136 54 154 64S164 110 136 121" stroke-width="10" opacity=".65"/>
+          </g>
+          <g class="smoke-cloud smoke-cloud--white smoke-cloud--wisps">
+            <path d="M79 22C49 8 19 28 26 47S8 85 22 105M35 96C17 117 55 140 78 129" stroke-width="3.9"/>
+          </g>
+          <g class="smoke-cloud smoke-cloud--black smoke-cloud--wisps">
+            <path d="M108 20C137 8 163 34 151 51S171 81 157 101M151 99C170 124 130 140 108 129" stroke-width="3.9"/>
+          </g>
+        </svg>
+      </span><img src="assets/icon.jpg" alt="" width="96" height="96"></a><a class="back-link" href="index.html" data-i18n="archive.back">← Voltar ao início</a><div class="theme-switcher"><button data-theme-option="ink">01</button><button data-theme-option="paper">02</button><button data-theme-option="stripe">03</button></div><div class="language-switcher" aria-label="Escolher idioma"><button data-language="pt">PT</button><button data-language="en">EN</button></div></header>
   <main id="conteudo">
     <section class="archive-hero"><p class="serial" data-i18n="archive.label">ARQUIVO / TODOS OS TRABALHOS</p><h1 data-i18n-html="archive.title">Obras em<br><em>andamento.</em></h1><p data-i18n="archive.description">Uma seleção organizada de projetos em mobile, web, backend, dados, C e IoT.</p></section>
     <section class="project-archive">
@@ -24,5 +61,6 @@
   </footer>
   <script src="js/projects-data.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/motion.js"></script>
 </body>
 </html>

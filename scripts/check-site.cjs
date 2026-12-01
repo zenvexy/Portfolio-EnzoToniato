@@ -6,6 +6,7 @@ const requiredFiles = [
   'projects.html',
   'styles/style.css',
   'js/main.js',
+  'js/motion.js',
   'js/projects-data.js'
 ];
 

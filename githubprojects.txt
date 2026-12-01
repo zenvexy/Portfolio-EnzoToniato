@@ -12,6 +12,10 @@ https://github.com/Zenkai-Team/Zenkai-Extension.git
  - https://open-vsx.org/extension/zenkai/zenkai-vscode-extension - https://marketplace.visualstudio.com/items?itemName=Zenkai.zenkai-vscode-extension
 https://github.com/ViselBrx/VinlandSaga-Theme.git
  - https://open-vsx.org/extension/vinlandsagatheme/vinland-saga-theme - https://marketplace.visualstudio.com/items?itemName=vinlandsagatheme.vinland-saga-theme
+- https://github.com/ViselBrx/Lunar-Theme
+ - https://marketplace.visualstudio.com/items?itemName=nocturne-city.lunar-moon-theme - https://open-vsx.org/extension/nocturne-city/lunar-moon-theme
+- https://github.com/zenvexy/Sabore-Extension
+ - https://marketplace.visualstudio.com/items?itemName=sabore-group.sabore-theme - pendente
 
 flutter 
 
