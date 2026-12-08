@@ -16,6 +16,8 @@ https://github.com/ViselBrx/VinlandSaga-Theme.git
  - https://marketplace.visualstudio.com/items?itemName=nocturne-city.lunar-moon-theme - https://open-vsx.org/extension/nocturne-city/lunar-moon-theme
 - https://github.com/zenvexy/Sabore-Extension
  - https://marketplace.visualstudio.com/items?itemName=sabore-group.sabore-theme - pendente
+- https://github.com/ViselBrx/Tao-Balance.git
+ - https://marketplace.visualstudio.com/items?itemName=hellsparadise.tao-balance - https://open-vsx.org/extension/hellsparadise/tao-balance
 
 flutter 
 

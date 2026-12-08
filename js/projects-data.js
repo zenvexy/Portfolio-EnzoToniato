@@ -18,6 +18,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Quiz Flutter",
@@ -37,6 +38,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Consumo de Água",
@@ -56,6 +58,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Abastecimento de Veículos",
@@ -75,6 +78,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Bitola",
@@ -94,6 +98,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Consulta ViaCEP",
@@ -113,6 +118,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Projeto Flutter",
@@ -132,6 +138,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Calculadora IMC",
@@ -151,6 +158,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Caminhadas e Calorias",
@@ -170,6 +178,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Funcionários JSON",
@@ -189,6 +198,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Splash Screen",
@@ -208,6 +218,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Produtos",
@@ -227,6 +238,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Fotos de Caminhadas",
@@ -246,6 +258,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "GPS",
@@ -265,6 +278,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Rotas e Mapas",
@@ -285,6 +299,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Rotas e Mapas",
@@ -305,6 +320,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Google Maps e API",
@@ -325,6 +341,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Google Maps e API",
@@ -345,6 +362,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Receitas com API",
@@ -364,6 +382,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Flutter Home Widget",
@@ -383,6 +402,7 @@ const projectCatalog = [
     ],
     "icon": "assets/flutter.png"
   },
+
   {
     "title": {
       "pt": "Saboré",
@@ -400,6 +420,7 @@ const projectCatalog = [
     "tech": [],
     "icon": "assets/sabore.png"
   },
+
   {
     "title": {
       "pt": "Cafeteria Aroma",
@@ -421,6 +442,7 @@ const projectCatalog = [
     ],
     "icon": "assets/vite.png"
   },
+
   {
     "title": {
       "pt": "Pizzaria Sesi",
@@ -442,6 +464,7 @@ const projectCatalog = [
     ],
     "icon": "assets/html.png"
   },
+
   {
     "title": {
       "pt": "Truco Cartas",
@@ -463,6 +486,7 @@ const projectCatalog = [
     ],
     "icon": "assets/js.png"
   },
+
   {
     "title": {
       "pt": "Pedra, Papel e Tesoura",
@@ -484,6 +508,7 @@ const projectCatalog = [
     ],
     "icon": "assets/js.png"
   },
+
   {
     "title": {
       "pt": "Álbum Copa 2026",
@@ -505,6 +530,7 @@ const projectCatalog = [
     ],
     "icon": "assets/html.png"
   },
+
   {
     "title": {
       "pt": "Valor do Dólar",
@@ -526,6 +552,7 @@ const projectCatalog = [
     ],
     "icon": "assets/js.png"
   },
+
   {
     "title": {
       "pt": "Receitas Fullstack API",
@@ -547,6 +574,7 @@ const projectCatalog = [
     ],
     "icon": "assets/js.png"
   },
+
   {
     "title": {
       "pt": "Enem Dev",
@@ -568,6 +596,7 @@ const projectCatalog = [
     ],
     "icon": "assets/html.png"
   },
+
   {
     "title": {
       "pt": "Atividade IoT",
@@ -586,6 +615,7 @@ const projectCatalog = [
     ],
     "icon": "assets/arduinoide.png"
   },
+
   {
     "title": {
       "pt": "Arduino IDE",
@@ -604,6 +634,7 @@ const projectCatalog = [
     ],
     "icon": "assets/arduinoide.png"
   },
+
   {
     "title": {
       "pt": "ESP32 Wi-Fi e Motor",
@@ -622,6 +653,7 @@ const projectCatalog = [
     ],
     "icon": "assets/arduinoide.png"
   },
+
   {
     "title": {
       "pt": "Sensores com ESP32",
@@ -640,6 +672,7 @@ const projectCatalog = [
     ],
     "icon": "assets/arduinoide.png"
   },
+
   {
     "title": {
       "pt": "Python Algoritmos",
@@ -658,6 +691,7 @@ const projectCatalog = [
     ],
     "icon": "assets/python.png"
   },
+
   {
     "title": {
       "pt": "Livros com Flask",
@@ -678,6 +712,7 @@ const projectCatalog = [
     ],
     "icon": "assets/python.png"
   },
+
   {
     "title": {
       "pt": "Desafios Python",
@@ -696,6 +731,7 @@ const projectCatalog = [
     ],
     "icon": "assets/python.png"
   },
+
   {
     "title": {
       "pt": "FastAPI Python",
@@ -715,6 +751,7 @@ const projectCatalog = [
     ],
     "icon": "assets/python.png"
   },
+
   {
     "title": {
       "pt": "Django Python",
@@ -734,6 +771,7 @@ const projectCatalog = [
     ],
     "icon": "assets/python.png"
   },
+
   {
     "title": {
       "pt": "CineList",
@@ -755,6 +793,7 @@ const projectCatalog = [
     ],
     "icon": "assets/python.png"
   },
+
   {
     "title": {
       "pt": "Star Wars Galactic Duel",
@@ -774,6 +813,7 @@ const projectCatalog = [
     ],
     "icon": "assets/react.png"
   },
+
   {
     "title": {
       "pt": "Backend React",
@@ -793,6 +833,7 @@ const projectCatalog = [
     ],
     "icon": "assets/react.png"
   },
+
   {
     "title": {
       "pt": "Just in Time",
@@ -811,6 +852,7 @@ const projectCatalog = [
     ],
     "icon": "assets/node.png"
   },
+
   {
     "title": {
       "pt": "GitParty",
@@ -829,6 +871,7 @@ const projectCatalog = [
     ],
     "icon": "assets/node.png"
   },
+
   {
     "title": {
       "pt": "Estacionamento",
@@ -847,6 +890,7 @@ const projectCatalog = [
     ],
     "icon": "assets/node.png"
   },
+
   {
     "title": {
       "pt": "Escola Avaliação",
@@ -865,6 +909,7 @@ const projectCatalog = [
     ],
     "icon": "assets/node.png"
   },
+
   {
     "title": {
       "pt": "Hotel Reservas",
@@ -883,6 +928,7 @@ const projectCatalog = [
     ],
     "icon": "assets/node.png"
   },
+
   {
     "title": {
       "pt": "Daily Check",
@@ -901,6 +947,7 @@ const projectCatalog = [
     ],
     "icon": "assets/node.png"
   },
+
   {
     "title": {
       "pt": "UltraTech Store",
@@ -919,6 +966,7 @@ const projectCatalog = [
     ],
     "icon": "assets/node.png"
   },
+
   {
     "title": {
       "pt": "Eventos Climáticos",
@@ -937,6 +985,7 @@ const projectCatalog = [
     ],
     "icon": "assets/node.png"
   },
+
   {
     "title": {
       "pt": "Prepara Saep",
@@ -955,6 +1004,7 @@ const projectCatalog = [
     ],
     "icon": "assets/node.png"
   },
+
   {
     "title": {
       "pt": "MongoDB",
@@ -973,6 +1023,7 @@ const projectCatalog = [
     ],
     "icon": "assets/mongodb.png"
   },
+
   {
     "title": {
       "pt": "Média Bimestral",
@@ -989,6 +1040,7 @@ const projectCatalog = [
     "tech": [],
     "icon": "assets/node.png"
   },
+
   {
     "title": {
       "pt": "Restaurant Plus",
@@ -1005,6 +1057,7 @@ const projectCatalog = [
     "tech": [],
     "icon": "assets/node.png"
   },
+
   {
     "title": {
       "pt": "Neon DB",
@@ -1021,6 +1074,7 @@ const projectCatalog = [
     "tech": [],
     "icon": "assets/neondb.jpeg"
   },
+
   {
     "title": {
       "pt": "Arquivos C",
@@ -1039,6 +1093,7 @@ const projectCatalog = [
     ],
     "icon": "assets/c.png"
   },
+
   {
     "title": {
       "pt": "Repositório LOP",
@@ -1057,6 +1112,7 @@ const projectCatalog = [
     ],
     "icon": "assets/c.png"
   },
+
   {
     "title": {
       "pt": "Backend Receitas Flutter",
@@ -1073,6 +1129,7 @@ const projectCatalog = [
     "tech": [],
     "icon": "assets/node.png"
   },
+
   {
     "category": "frontend",
     "links": [
@@ -1118,4 +1175,3 @@ const techAssets = {
   "Draw.io": "drawio.png",
   "XAMPP": "xampp.jpg"
 };
-

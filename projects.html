@@ -1,17 +1,20 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Arquivo de projetos de Enzo Toniato."><title>Arquivo — Enzo Toniato</title>
-  <link rel="icon" type="image/jpeg" href="assets/icon.jpg"><link rel="stylesheet" href="styles/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Arquivo de projetos de Enzo Toniato.">
+  <title>Arquivo — Enzo Toniato</title>
+  <link rel="icon" type="image/jpeg" href="assets/icon.jpg">
+  <link rel="stylesheet" href="styles/style.css">
 </head>
 <body data-theme="ink" class="archive-page" id="top">
   <a class="skip-link" href="#conteudo" data-i18n="skip">Ir para o conteúdo</a>
   <div class="page-frame" aria-hidden="true"></div>
+
   <svg class="aura-filters" width="0" height="0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <filter id="tao-distortion" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" x="-48" y="-128" width="272" height="448" color-interpolation-filters="sRGB">
-        <!-- Seamless noise moves upward at 24 units/s; the wrap samples identical pixels. -->
         <feTurbulence type="fractalNoise" baseFrequency=".0234375 .0390625" numOctaves="3" seed="12" stitchTiles="stitch" x="0" y="0" width="128" height="128" result="noise-tile"/>
         <feTile in="noise-tile" x="-48" y="-128" width="272" height="448" result="noise-field"/>
         <feOffset in="noise-field" dx="0" dy="0" x="-48" y="-128" width="272" height="448" result="flow-noise">
@@ -27,7 +30,9 @@
       </filter>
     </defs>
   </svg>
-  <header class="masthead"><a class="wordmark" href="index.html" aria-label="Enzo Toniato - Inicio"><span class="wordmark-aura" aria-hidden="true">
+
+  <header class="masthead">
+    <a class="wordmark" href="index.html" aria-label="Enzo Toniato - Inicio"><span class="wordmark-aura" aria-hidden="true">
         <svg class="smoke-svg" viewBox="0 0 176 152" preserveAspectRatio="none" focusable="false">
           <g class="smoke-cloud smoke-cloud--white">
             <rect x="28" y="24" width="120" height="104" rx="24" stroke-width="13" opacity=".65"/>
@@ -45,20 +50,55 @@
             <path d="M108 20C137 8 163 34 151 51S171 81 157 101M151 99C170 124 130 140 108 129" stroke-width="3.9"/>
           </g>
         </svg>
-      </span><img src="assets/icon.jpg" alt="" width="96" height="96"></a><a class="back-link" href="index.html" data-i18n="archive.back">← Voltar ao início</a><div class="theme-switcher"><button data-theme-option="ink">01</button><button data-theme-option="paper">02</button><button data-theme-option="stripe">03</button></div><div class="language-switcher" aria-label="Escolher idioma"><button data-language="pt">PT</button><button data-language="en">EN</button></div></header>
+      </span><img src="assets/icon.jpg" alt="" width="96" height="96"></a>
+    <a class="back-link" href="index.html" data-i18n="archive.back">← Voltar ao início</a>
+    <div class="theme-switcher">
+      <button data-theme-option="ink">01</button>
+      <button data-theme-option="paper">02</button>
+      <button data-theme-option="stripe">03</button>
+    </div>
+    <div class="language-switcher" aria-label="Escolher idioma">
+      <button data-language="pt">PT</button>
+      <button data-language="en">EN</button>
+    </div>
+  </header>
+
   <main id="conteudo">
-    <section class="archive-hero"><p class="serial" data-i18n="archive.label">ARQUIVO / TODOS OS TRABALHOS</p><h1 data-i18n-html="archive.title">Obras em<br><em>andamento.</em></h1><p data-i18n="archive.description">Uma seleção organizada de projetos em mobile, web, backend, dados, C e IoT.</p></section>
+    <section class="archive-hero">
+      <p class="serial" data-i18n="archive.label">ARQUIVO / TODOS OS TRABALHOS</p>
+      <h1 data-i18n-html="archive.title">Obras em<br><em>andamento.</em></h1>
+      <p data-i18n="archive.description">Uma seleção organizada de projetos em mobile, web, backend, dados, C e IoT.</p>
+    </section>
+
     <section class="project-archive">
-      <div class="filter-row" aria-label="Filtrar projetos"><button class="is-active" data-filter="all" data-i18n="filter.all">Tudo</button><button data-filter="flutter">Flutter</button><button data-filter="frontend">Web</button><button data-filter="react">React</button><button data-filter="backend">Backend</button><button data-filter="python">Python</button><button data-filter="fullstack">Full-stack</button><button data-filter="arduino">IoT</button><button data-filter="c">C</button></div>
-      <label class="search-field"><span data-i18n="search.label">BUSCAR NO ARQUIVO</span><input id="project-search" type="search" autocomplete="off" placeholder="Nome, tecnologia ou categoria…" data-placeholder="search.placeholder"></label>
+      <div class="filter-row" aria-label="Filtrar projetos">
+        <button class="is-active" data-filter="all" data-i18n="filter.all">Tudo</button>
+        <button data-filter="flutter">Flutter</button>
+        <button data-filter="frontend">Web</button>
+        <button data-filter="react">React</button>
+        <button data-filter="backend">Backend</button>
+        <button data-filter="python">Python</button>
+        <button data-filter="fullstack">Full-stack</button>
+        <button data-filter="arduino">IoT</button>
+        <button data-filter="c">C</button>
+      </div>
+
+      <label class="search-field">
+        <span data-i18n="search.label">BUSCAR NO ARQUIVO</span>
+        <input id="project-search" type="search" autocomplete="off" placeholder="Nome, tecnologia ou categoria…" data-placeholder="search.placeholder">
+      </label>
+
       <p id="project-count" class="serial" role="status" aria-live="polite">CARREGANDO ARQUIVO...</p>
+
       <div id="project-list" class="project-list"></div>
     </section>
   </main>
+
   <footer>
     <p>© <span id="year"></span> ENZO TONIATO - <span data-i18n="footer.archive">ARQUIVO ABERTO</span></p>
     <a href="#top" aria-label="Voltar ao topo">↑</a>
   </footer>
+
   <script src="js/projects-data.js"></script>
   <script src="js/main.js"></script>
   <script src="js/motion.js"></script>

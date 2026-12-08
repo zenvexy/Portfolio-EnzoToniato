@@ -11,6 +11,7 @@
 <body data-theme="ink" id="top">
   <a class="skip-link" href="#inicio" data-i18n="skip">Ir para o conteúdo</a>
   <div class="page-frame" aria-hidden="true"></div>
+
   <svg class="aura-filters" width="0" height="0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <filter id="tao-distortion" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse" x="-48" y="-128" width="272" height="448" color-interpolation-filters="sRGB">
@@ -29,6 +30,7 @@
       </filter>
     </defs>
   </svg>
+
   <header class="masthead">
     <a class="wordmark" href="#inicio" aria-label="Enzo Toniato - Inicio"><span class="wordmark-aura" aria-hidden="true">
         <svg class="smoke-svg" viewBox="0 0 176 152" preserveAspectRatio="none" focusable="false">
@@ -49,16 +51,26 @@
           </g>
         </svg>
       </span><img src="assets/icon.jpg" alt="" width="96" height="96"></a>
+
     <button class="menu-button" aria-expanded="false" aria-controls="navigation">MENU <i></i></button>
     <nav id="navigation" class="navigation">
-      <a href="#sobre" data-i18n="nav.about">Sobre</a><a href="#skills" data-i18n="nav.skills">Tecnologias</a><a class="nav-projects" href="projects.html" data-i18n="nav.projects">Projetos</a><a href="#extensoes" data-i18n="nav.extensions">Extensões</a><a href="#contato" data-i18n="nav.contact">Contato</a>
+      <a href="#sobre" data-i18n="nav.about">Sobre</a>
+      <a href="#skills" data-i18n="nav.skills">Tecnologias</a>
+      <a class="nav-projects" href="projects.html" data-i18n="nav.projects">Projetos</a>
+      <a href="#extensoes" data-i18n="nav.extensions">Extensões</a>
+      <a href="#contato" data-i18n="nav.contact">Contato</a>
     </nav>
+
     <div class="theme-switcher" aria-label="Escolher tema">
       <button data-theme-option="ink" title="Preto">01</button>
       <button data-theme-option="paper" title="Branco">02</button>
       <button data-theme-option="stripe" title="Listras">03</button>
     </div>
-    <div class="language-switcher" aria-label="Escolher idioma"><button data-language="pt">PT</button><button data-language="en">EN</button></div>
+
+    <div class="language-switcher" aria-label="Escolher idioma">
+      <button data-language="pt">PT</button>
+      <button data-language="en">EN</button>
+    </div>
   </header>
 
   <main>
@@ -67,27 +79,58 @@
         <p class="serial"><span class="status-dot"></span> ENZO TONIATO / FULL-STACK DEVELOPER</p>
         <h1 data-i18n-html="hero.title">CÓDIGO<br><em>COM</em><br>PROPÓSITO.</h1>
         <p class="lead" data-i18n="hero.lead">Enzo Toniato é desenvolvedor full-stack. Interfaces, sistemas e aplicações que não dependem de barulho para serem notadas.</p>
-        <div class="hero-links"><a class="cut-button" href="projects.html"><span data-i18n="hero.work">Ver trabalhos</span> <b>↘</b></a><a href="#contato" class="underlink" data-i18n="hero.contact">Iniciar contato</a></div>
+        <div class="hero-links">
+          <a class="cut-button" href="projects.html"><span data-i18n="hero.work">Ver trabalhos</span> <b>↘</b></a>
+          <a href="#contato" class="underlink" data-i18n="hero.contact">Iniciar contato</a>
+        </div>
       </div>
       <figure class="hero-visual reveal">
         <img src="assets/thorfinn.png" alt="Thorfinn" width="1280" height="720" fetchpriority="high">
+        <svg class="wind-trails" viewBox="0 0 600 500" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <g class="wind-ribbon">
+            <path pathLength="100" d="M-90 386C74 376 120 323 233 307S450 321 676 154"/>
+            <path pathLength="100" d="M-70 393C72 382 120 334 222 316S454 323 658 177"/>
+          </g>
+          <g class="wind-ribbon wind-ribbon--high">
+            <path pathLength="100" d="M-82 162C71 191 136 150 249 122S481 116 663 29"/>
+            <path pathLength="100" d="M-57 170C76 189 145 160 251 129S491 119 664 38"/>
+          </g>
+          <g class="wind-flecks" fill="#fff">
+            <path d="m54 304 12-5-8 7z M168 339l7-4-2 4z M441 210l10-3-7 6z M359 109l6-5-2 5z"/>
+            <path d="m93 148 7-2-5 5z M499 68l9-5-6 7z M306 297l6-3-3 5z"/>
+          </g>
+        </svg>
         <figcaption data-i18n="hero.caption">01 — CADA PROJETO, UM NOVO CAPÍTULO</figcaption>
       </figure>
-      <div class="hero-index"><span data-i18n="hero.scroll">EXPLORE O PRÓXIMO CAPÍTULO</span> ↓</div>
+      <a class="hero-index" href="#sobre"><span data-i18n="hero.scroll">EXPLORE O PRÓXIMO CAPÍTULO</span><span aria-hidden="true">↓</span></a>
     </section>
 
     <section id="sobre" class="section manifesto">
       <div class="section-number">02</div>
-      <div class="section-title reveal"><p class="serial" data-i18n="about.label">PERFIL / MANIFESTO</p><h2 data-i18n-html="about.title">Menos ruído.<br><em>Mais execução.</em></h2></div>
+      <div class="section-title reveal">
+        <p class="serial" data-i18n="about.label">PERFIL / MANIFESTO</p>
+        <h2 data-i18n-html="about.title">Menos ruído.<br><em>Mais execução.</em></h2>
+      </div>
+
       <div class="about-content">
         <div class="manifesto-copy reveal">
           <p data-i18n="about.first">Sou um desenvolvedor em evolução constante, interessado em transformar boas ideias em produtos simples de usar e fáceis de manter.</p>
           <p data-i18n="about.second">Minha jornada passa por aplicativos mobile, interfaces web, APIs e bancos de dados. Gosto de resolver problemas com clareza, organização e atenção aos detalhes.</p>
           <p data-i18n="about.third">Também gosto de criar projetos pessoais e intuitivos, pensando em experiências úteis para quem vai utilizá-los. Meu objetivo é contribuir e me destacar na área da programação, evoluindo a cada projeto.</p>
-          <dl class="identity-list"><div><dt data-i18n="about.base">BASE</dt><dd>Pedreira, SP</dd></div><div><dt data-i18n="about.focus">FOCO</dt><dd>Full-stack</dd></div><div><dt data-i18n="about.education.label">FORMAÇÃO</dt><dd data-i18n="about.education">SESI 356 — Amparo / SENAI Jaguariúna</dd></div><div><dt data-i18n="about.status">STATUS</dt><dd data-i18n="about.building">Em construção</dd></div></dl>
+          <dl class="identity-list">
+            <div><dt data-i18n="about.base">BASE</dt><dd>Pedreira, SP</dd></div>
+            <div><dt data-i18n="about.focus">FOCO</dt><dd>Full-stack</dd></div>
+            <div><dt data-i18n="about.education.label">FORMAÇÃO</dt><dd data-i18n="about.education">SESI 356 — Amparo / SENAI Jaguariúna</dd></div>
+            <div><dt data-i18n="about.status">STATUS</dt><dd data-i18n="about.building">Em construção</dd></div>
+          </dl>
         </div>
         <aside class="profile-code reveal">
-          <div class="profile-code-header"><span class="code-dot"></span><span class="code-dot"></span><span class="code-dot"></span><span class="code-filename">enzo.profile</span></div>
+          <div class="profile-code-header">
+            <span class="code-dot"></span>
+            <span class="code-dot"></span>
+            <span class="code-dot"></span>
+            <span class="code-filename">enzo.profile</span>
+          </div>
           <pre><code><span class="code-keyword">const</span> player = {
   <span class="code-property">role</span>: "<span data-i18n="about.code.role">Desenvolvedor Full-Stack</span>",
   <span class="code-property">location</span>: "<span data-i18n="about.code.location">Pedreira, SP</span>",
@@ -102,76 +145,186 @@
 
     <section id="skills" class="section arsenal">
       <div class="section-number">03</div>
-      <div class="section-title reveal"><p class="serial" data-i18n="skills.label">TECNOLOGIAS / TECH STACK</p><h2 data-i18n-html="skills.title">Tecnologias<br><em>na prática.</em></h2></div>
-      <div class="skill-list reveal"><article><div class="skill-heading"><span>01</span><h3>Frontend</h3></div><div class="tech-list" data-tech="HTML|CSS|JavaScript|React|Vite"></div></article>
-<article><div class="skill-heading"><span>02</span><h3>Mobile</h3></div><div class="tech-list" data-tech="Flutter|Dart"></div></article>
-<article><div class="skill-heading"><span>03</span><h3>Backend</h3></div><div class="tech-list" data-tech="Node.js|Python"></div></article>
-<article><div class="skill-heading"><span>04</span><h3 data-i18n="skill.3">DADOS</h3></div><div class="tech-list" data-tech="MySQL|MongoDB|Prisma|Supabase|Neon DB|Firebase"></div></article>
-<article><div class="skill-heading"><span>05</span><h3 data-i18n="skill.4">EMBARCADOS</h3></div><div class="tech-list" data-tech="C|Arduino"></div></article>
-<article><div class="skill-heading"><span>06</span><h3 data-i18n="skill.5">FERRAMENTAS</h3></div><div class="tech-list" data-tech="Git|GitHub|VS Code|Cursor|Antigravity|Insomnia|Draw.io|XAMPP"></div></article></div>
+      <div class="section-title reveal">
+        <p class="serial" data-i18n="skills.label">TECNOLOGIAS / TECH STACK</p>
+        <h2 data-i18n-html="skills.title">Tecnologias<br><em>na prática.</em></h2>
+      </div>
+
+      <div class="skill-list reveal">
+        <article>
+          <div class="skill-heading"><span>01</span><h3>Frontend</h3></div>
+          <div class="tech-list" data-tech="HTML|CSS|JavaScript|React|Vite"></div>
+        </article>
+
+        <article>
+          <div class="skill-heading"><span>02</span><h3>Mobile</h3></div>
+          <div class="tech-list" data-tech="Flutter|Dart"></div>
+        </article>
+
+        <article>
+          <div class="skill-heading"><span>03</span><h3>Backend</h3></div>
+          <div class="tech-list" data-tech="Node.js|Python"></div>
+        </article>
+
+        <article>
+          <div class="skill-heading"><span>04</span><h3 data-i18n="skill.3">DADOS</h3></div>
+          <div class="tech-list" data-tech="MySQL|MongoDB|Prisma|Supabase|Neon DB|Firebase"></div>
+        </article>
+
+        <article>
+          <div class="skill-heading"><span>05</span><h3 data-i18n="skill.4">EMBARCADOS</h3></div>
+          <div class="tech-list" data-tech="C|Arduino"></div>
+        </article>
+
+        <article>
+          <div class="skill-heading"><span>06</span><h3 data-i18n="skill.5">FERRAMENTAS</h3></div>
+          <div class="tech-list" data-tech="Git|GitHub|VS Code|Cursor|Antigravity|Insomnia|Draw.io|XAMPP"></div>
+        </article>
+      </div>
     </section>
 
     <section id="projetos" class="section selected-work">
       <div class="section-number">04</div>
-      <div class="section-title reveal"><p class="serial" data-i18n="projects.label">SELEÇÃO / 2026</p><h2 data-i18n-html="projects.title">Projetos que<br><em>deixam marca.</em></h2></div>
-      <div class="featured-grid">
-        <article class="feature feature-large reveal"><img src="assets/sabore.png" alt="Projeto Saboré"><div><p data-i18n="capstone">TCC / FULL-STACK / 01</p><h3>Saboré</h3><div class="tech-list" data-tech="GitHub"></div><span data-i18n="projects.sabore">Experiência digital desenvolvida em equipe como projeto de conclusão.</span><a href="https://sabore-back-end-rho.vercel.app/" target="_blank" rel="noreferrer" data-i18n="projects.open">Abrir projeto ↗</a><a href="https://github.com/IsabelleBorges26/Sabore" target="_blank" rel="noreferrer">GitHub ↗</a></div></article>
-        <article class="feature reveal"><img src="assets/zenkai.png" alt="Projeto Zenkai"><div><p>WEB / 02</p><h3>Zenkai</h3><span data-i18n="projects.zenkai">Experiência casual de entretenimento para web.</span><a href="https://zenkai-streaming.vercel.app/" target="_blank" rel="noreferrer" data-i18n="projects.open">Abrir projeto ↗</a><a href="https://zenkai-add.vercel.app/" target="_blank" rel="noreferrer" data-i18n="preview">Preview ↗</a></div></article>
+      <div class="section-title reveal">
+        <p class="serial" data-i18n="projects.label">SELEÇÃO / 2026</p>
+        <h2 data-i18n-html="projects.title">Projetos que<br><em>deixam marca.</em></h2>
       </div>
-      <a class="archive-link reveal" href="projects.html"><span data-i18n="projects.archive">EXPLORAR TODOS OS PROJETOS</span><b data-total-projects>57</b><i>↘</i></a>
+
+      <div class="featured-grid">
+        <article class="feature feature-large reveal">
+          <img src="assets/sabore.png" alt="Projeto Saboré">
+          <div>
+            <p data-i18n="capstone">TCC / FULL-STACK / 01</p>
+            <h3>Saboré</h3>
+            <div class="tech-list" data-tech="GitHub"></div>
+            <span data-i18n="projects.sabore">Experiência digital desenvolvida em equipe como projeto de conclusão.</span>
+            <a href="https://sabore-back-end-rho.vercel.app/" target="_blank" rel="noreferrer" data-i18n="projects.open">Abrir projeto ↗</a><a href="https://github.com/IsabelleBorges26/Sabore" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="feature reveal">
+          <img src="assets/zenkai.png" alt="Projeto Zenkai">
+          <div>
+            <p>WEB / 02</p>
+            <h3>Zenkai</h3>
+            <span data-i18n="projects.zenkai">Experiência casual de entretenimento para web.</span>
+            <a href="https://zenkai-streaming.vercel.app/" target="_blank" rel="noreferrer" data-i18n="projects.open">Abrir projeto ↗</a><a href="https://zenkai-add.vercel.app/" target="_blank" rel="noreferrer" data-i18n="preview">Preview ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <a class="archive-link reveal" href="projects.html">
+        <span data-i18n="projects.archive">EXPLORAR TODOS OS PROJETOS</span>
+        <b data-total-projects>57</b>
+        <i>↘</i>
+      </a>
     </section>
 
     <section id="extensoes" class="section extensions-section">
       <div class="section-number">05</div>
-      <div class="section-title reveal"><p class="serial" data-i18n="extensions.label">ECOSSISTEMA / VS CODE</p><h2 data-i18n-html="extensions.title">Extensões que<br><em>personalizam.</em></h2></div>
+      <div class="section-title reveal">
+        <p class="serial" data-i18n="extensions.label">ECOSSISTEMA / VS CODE</p>
+        <h2 data-i18n-html="extensions.title">Extensões que<br><em>personalizam.</em></h2>
+      </div>
+
       <div class="extension-grid reveal">
         <article class="extension-card">
-          <div class="extension-top"><img src="assets/vscode.png" alt="" width="48" height="48" loading="lazy"><span>01 / THEME</span></div>
+          <div class="extension-top"><img src="assets/extensions/hells-paraside.png" alt="" width="48" height="48" loading="lazy"><span>01 / THEME</span></div>
           <h3>Hells Paraside Theme</h3>
           <p data-i18n="extensions.hells">Coleção com quatro temas escuros inspirados em Hell's Paradise: Gabimaru, Sagiri, Yuzuriha e Tao Fa, além de ícones de produto exclusivos.</p>
-          <div class="extension-links"><a href="https://marketplace.visualstudio.com/items?itemName=hellsparadise.hells-paraside-theme" target="_blank" rel="noreferrer">Marketplace ↗</a><a href="https://open-vsx.org/extension/hellsparadise/hells-paraside-theme" target="_blank" rel="noreferrer">Open VSX ↗</a><a href="https://github.com/ViselBrx/HellsParaside-Extension" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+          <div class="extension-links">
+            <a href="https://marketplace.visualstudio.com/items?itemName=hellsparadise.hells-paraside-theme" target="_blank" rel="noreferrer">Marketplace ↗</a>
+            <a href="https://open-vsx.org/extension/hellsparadise/hells-paraside-theme" target="_blank" rel="noreferrer">Open VSX ↗</a>
+            <a href="https://github.com/ViselBrx/HellsParaside-Extension" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
         </article>
+
         <article class="extension-card">
-          <div class="extension-top"><img src="assets/vscode.png" alt="" width="48" height="48" loading="lazy"><span>02 / THEME</span></div>
+          <div class="extension-top"><img src="assets/extensions/ddlc.jpg" alt="" width="48" height="48" loading="lazy"><span>02 / THEME</span></div>
           <h3>DDLC Chibi Themes</h3>
           <p data-i18n="extensions.ddlc">Quatro temas escuros com Monika, Sayori, Natsuki e Yuri, ícones literários, chibis, diálogos interativos e poemas em múltiplos idiomas.</p>
-          <div class="extension-links"><a href="https://marketplace.visualstudio.com/items?itemName=ddlc-fan.ddlc-themes" target="_blank" rel="noreferrer">Marketplace ↗</a><a href="https://open-vsx.org/extension/ddlc-fan/ddlc-themes" target="_blank" rel="noreferrer">Open VSX ↗</a><a href="https://github.com/ViselBrx/DDLC-Extension" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+          <div class="extension-links">
+            <a href="https://marketplace.visualstudio.com/items?itemName=ddlc-fan.ddlc-themes" target="_blank" rel="noreferrer">Marketplace ↗</a>
+            <a href="https://open-vsx.org/extension/ddlc-fan/ddlc-themes" target="_blank" rel="noreferrer">Open VSX ↗</a>
+            <a href="https://github.com/ViselBrx/DDLC-Extension" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
         </article>
+
         <article class="extension-card">
-          <div class="extension-top"><img src="assets/vscode.png" alt="" width="48" height="48" loading="lazy"><span>03 / THEME</span></div>
+          <div class="extension-top"><img src="assets/extensions/nocturne-city.png" alt="" width="48" height="48" loading="lazy"><span>03 / THEME</span></div>
           <h3>Nocturne City</h3>
           <p data-i18n="extensions.nocturne">Coleção com dez temas escuros inspirados em cidades à noite, reunindo neon, chuva, portos, lanternas, névoa e arquitetura gótica.</p>
-          <div class="extension-links"><a href="https://marketplace.visualstudio.com/items?itemName=nocturne-city.nocturne-city-theme" target="_blank" rel="noreferrer">Marketplace ↗</a><a href="https://open-vsx.org/extension/nocturne-city/nocturne-city-theme" target="_blank" rel="noreferrer">Open VSX ↗</a><a href="https://github.com/ViselBrx/NocturneCity-Extension" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+          <div class="extension-links">
+            <a href="https://marketplace.visualstudio.com/items?itemName=nocturne-city.nocturne-city-theme" target="_blank" rel="noreferrer">Marketplace ↗</a>
+            <a href="https://open-vsx.org/extension/nocturne-city/nocturne-city-theme" target="_blank" rel="noreferrer">Open VSX ↗</a>
+            <a href="https://github.com/ViselBrx/NocturneCity-Extension" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
         </article>
+
         <article class="extension-card">
-          <div class="extension-top"><img src="assets/vscode.png" alt="" width="48" height="48" loading="lazy"><span>04 / THEME</span></div>
+          <div class="extension-top"><img src="assets/extensions/dark-fantasy.png" alt="" width="48" height="48" loading="lazy"><span>04 / THEME</span></div>
           <h3>Dark Fantasy Extension</h3>
           <p data-i18n="extensions.fantasy">Três temas sombrios — Vespergrim, Myrkwood e Noxthar — com paletas de grimórios, alquimia e magia espectral, além de ícones pixel art.</p>
-          <div class="extension-links"><a href="https://marketplace.visualstudio.com/items?itemName=dark-fantasy-theme.dark-fantasy-theme" target="_blank" rel="noreferrer">Marketplace ↗</a><a href="https://open-vsx.org/extension/dark-fantasy-theme/dark-fantasy-theme" target="_blank" rel="noreferrer">Open VSX ↗</a><a href="https://github.com/ViselBrx/DarkFantasy-Extension" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+          <div class="extension-links">
+            <a href="https://marketplace.visualstudio.com/items?itemName=dark-fantasy-theme.dark-fantasy-theme" target="_blank" rel="noreferrer">Marketplace ↗</a>
+            <a href="https://open-vsx.org/extension/dark-fantasy-theme/dark-fantasy-theme" target="_blank" rel="noreferrer">Open VSX ↗</a>
+            <a href="https://github.com/ViselBrx/DarkFantasy-Extension" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
         </article>
+
         <article class="extension-card">
-          <div class="extension-top"><img src="assets/vscode.png" alt="" width="48" height="48" loading="lazy"><span>05 / THEME</span></div>
+          <div class="extension-top"><img src="assets/extensions/zenkai.png" alt="" width="48" height="48" loading="lazy"><span>05 / THEME</span></div>
           <h3>Zenkai Theme</h3>
           <p data-i18n="extensions.zenkai">Ecossistema neon com onze variantes escuras, superfícies translúcidas e contraste ajustado para criar uma experiência de código vibrante e autoral.</p>
-          <div class="extension-links"><a href="https://marketplace.visualstudio.com/items?itemName=Zenkai.zenkai-vscode-extension" target="_blank" rel="noreferrer">Marketplace ↗</a><a href="https://open-vsx.org/extension/zenkai/zenkai-vscode-extension" target="_blank" rel="noreferrer">Open VSX ↗</a><a href="https://github.com/Zenkai-Team/Zenkai-Extension" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+          <div class="extension-links">
+            <a href="https://marketplace.visualstudio.com/items?itemName=Zenkai.zenkai-vscode-extension" target="_blank" rel="noreferrer">Marketplace ↗</a>
+            <a href="https://open-vsx.org/extension/zenkai/zenkai-vscode-extension" target="_blank" rel="noreferrer">Open VSX ↗</a>
+            <a href="https://github.com/Zenkai-Team/Zenkai-Extension" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
         </article>
+
         <article class="extension-card">
-          <div class="extension-top"><img src="assets/vscode.png" alt="" width="48" height="48" loading="lazy"><span>06 / THEME</span></div>
+          <div class="extension-top"><img src="assets/extensions/vinland-saga.png" alt="" width="48" height="48" loading="lazy"><span>06 / THEME</span></div>
           <h3>Vinland Saga Theme</h3>
           <p data-i18n="extensions.vinland">Cinco temas escuros inspirados em Thorfinn, Thors, Askeladd, Canute e Einar, com paletas próprias para o editor e a interface.</p>
-          <div class="extension-links"><a href="https://marketplace.visualstudio.com/items?itemName=vinlandsagatheme.vinland-saga-theme" target="_blank" rel="noreferrer">Marketplace ↗</a><a href="https://open-vsx.org/extension/vinlandsagatheme/vinland-saga-theme" target="_blank" rel="noreferrer">Open VSX ↗</a><a href="https://github.com/ViselBrx/VinlandSaga-Theme" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+          <div class="extension-links">
+            <a href="https://marketplace.visualstudio.com/items?itemName=vinlandsagatheme.vinland-saga-theme" target="_blank" rel="noreferrer">Marketplace ↗</a>
+            <a href="https://open-vsx.org/extension/vinlandsagatheme/vinland-saga-theme" target="_blank" rel="noreferrer">Open VSX ↗</a>
+            <a href="https://github.com/ViselBrx/VinlandSaga-Theme" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
         </article>
+
         <article class="extension-card">
-          <div class="extension-top"><img src="assets/vscode.png" alt="" width="48" height="48" loading="lazy"><span>07 / THEME</span></div>
+          <div class="extension-top"><img src="assets/extensions/lunar-moon.png" alt="" width="48" height="48" loading="lazy"><span>07 / THEME</span></div>
           <h3>Lunar Moon Theme</h3>
           <p data-i18n="extensions.lunar">Tema escuro inspirado pela Lua, com paletas sutis e contraste ajustado para o editor e a interface do VS Code.</p>
-          <div class="extension-links"><a href="https://marketplace.visualstudio.com/items?itemName=nocturne-city.lunar-moon-theme" target="_blank" rel="noreferrer">Marketplace ↗</a><a href="https://open-vsx.org/extension/nocturne-city/lunar-moon-theme" target="_blank" rel="noreferrer">Open VSX ↗</a><a href="https://github.com/ViselBrx/Lunar-Theme" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+          <div class="extension-links">
+            <a href="https://marketplace.visualstudio.com/items?itemName=nocturne-city.lunar-moon-theme" target="_blank" rel="noreferrer">Marketplace ↗</a>
+            <a href="https://open-vsx.org/extension/nocturne-city/lunar-moon-theme" target="_blank" rel="noreferrer">Open VSX ↗</a>
+            <a href="https://github.com/ViselBrx/Lunar-Theme" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
         </article>
+
         <article class="extension-card">
-          <div class="extension-top"><img src="assets/vscode.png" alt="" width="48" height="48" loading="lazy"><span>08 / THEME</span></div>
+          <div class="extension-top"><img src="assets/extensions/sabore.png" alt="" width="48" height="48" loading="lazy"><span>08 / THEME</span></div>
           <h3>Sabore Theme</h3>
           <p data-i18n="extensions.sabore">Tema visual do ecossistema Sabore, criado para personalizar o VS Code com uma identidade própria e coerente.</p>
-          <div class="extension-links"><a href="https://marketplace.visualstudio.com/items?itemName=sabore-group.sabore-theme" target="_blank" rel="noreferrer">Marketplace ↗</a><a href="https://open-vsx.org/extension/sabore-group/sabore-theme" target="_blank" rel="noreferrer">Open VSX ↗</a><a href="https://github.com/zenvexy/Sabore-Extension" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+          <div class="extension-links">
+            <a href="https://marketplace.visualstudio.com/items?itemName=sabore-group.sabore-theme" target="_blank" rel="noreferrer">Marketplace ↗</a>
+            <a href="https://open-vsx.org/extension/sabore-group/sabore-theme" target="_blank" rel="noreferrer">Open VSX ↗</a>
+            <a href="https://github.com/zenvexy/Sabore-Extension" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="extension-card">
+          <div class="extension-top"><img src="assets/extensions/tao-balance.jpg" alt="" width="48" height="48" loading="lazy"><span data-i18n="extensions.tao.category">09 / FOCO</span></div>
+          <h3>Tao Balance</h3>
+          <p data-i18n="extensions.tao">Organize tarefas, cronometre sessões de foco e acompanhe seu ritmo no VS Code, com inspiração no Tao de Hell’s Paradise.</p>
+          <div class="extension-links">
+            <a href="https://marketplace.visualstudio.com/items?itemName=hellsparadise.tao-balance" target="_blank" rel="noreferrer">Marketplace ↗</a>
+            <a href="https://open-vsx.org/extension/hellsparadise/tao-balance" target="_blank" rel="noreferrer">Open VSX ↗</a>
+            <a href="https://github.com/ViselBrx/Tao-Balance" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
         </article>
       </div>
     </section>
@@ -181,18 +334,35 @@
       <h2 data-i18n-html="contact.title">Vamos construir<br><em>algo memorável.</em></h2>
       <p class="contact-intro" data-i18n="contact.intro">Disponível para projetos, oportunidades e novas ideias. Escolha o canal que preferir.</p>
       <div class="contact-grid">
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=enzotoniato339@gmail.com" target="_blank" rel="noreferrer"><span><small data-i18n="contact.email">E-MAIL</small>enzotoniato339@gmail.com</span><b>↗</b></a>
-        <a href="https://wa.me/5519996849183" target="_blank" rel="noreferrer"><span><small data-i18n="contact.message">MENSAGEM</small>WhatsApp</span><b>↗</b></a>
-        <a href="https://github.com/zenvexy" target="_blank" rel="noreferrer"><span><small data-i18n="contact.code">CÓDIGO</small>GitHub</span><b>↗</b></a>
-        <a href="https://www.linkedin.com/in/enzo-semenssi-toniato-81929b400/" target="_blank" rel="noreferrer"><span><small data-i18n="contact.network">REDE PROFISSIONAL</small>LinkedIn</span><b>↗</b></a>
-        <a href="https://github.com/ViselBrx" target="_blank" rel="noreferrer"><span><small data-i18n="contact.code.secondary">CÓDIGO SECUNDÁRIO</small>GitHub</span><b>↗</b></a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=enzotoniato339@gmail.com" target="_blank" rel="noreferrer">
+          <span><small data-i18n="contact.email">E-MAIL</small>enzotoniato339@gmail.com</span>
+          <b>↗</b>
+        </a>
+        <a href="https://wa.me/5519996849183" target="_blank" rel="noreferrer">
+          <span><small data-i18n="contact.message">MENSAGEM</small>WhatsApp</span>
+          <b>↗</b>
+        </a>
+        <a href="https://github.com/zenvexy" target="_blank" rel="noreferrer">
+          <span><small data-i18n="contact.code">CÓDIGO</small>GitHub</span>
+          <b>↗</b>
+        </a>
+        <a href="https://www.linkedin.com/in/enzo-semenssi-toniato-81929b400/" target="_blank" rel="noreferrer">
+          <span><small data-i18n="contact.network">REDE PROFISSIONAL</small>LinkedIn</span>
+          <b>↗</b>
+        </a>
+        <a href="https://github.com/ViselBrx" target="_blank" rel="noreferrer">
+          <span><small data-i18n="contact.code.secondary">CÓDIGO SECUNDÁRIO</small>GitHub</span>
+          <b>↗</b>
+        </a>
       </div>
     </section>
   </main>
+
   <footer>
     <p>© <span id="year"></span> ENZO TONIATO - <span data-i18n="footer">FEITO COM PROPÓSITO</span></p>
     <a href="#top" aria-label="Voltar ao topo">↑</a>
   </footer>
+
   <script src="js/projects-data.js"></script>
   <script src="js/main.js"></script>
   <script src="js/motion.js"></script>

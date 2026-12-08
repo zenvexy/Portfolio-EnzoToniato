@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="black">
+  <!-- A broad brushstroke with a dry, split tip. -->
+  <path d="M185 48C154 18 101 12 63 41C25 70 15 119 35 160C50 194 86 215 125 214C167 213 198 190 208 156C214 137 213 119 208 103C219 123 224 150 212 177C197 213 155 236 110 230C64 225 22 196 10 150C-3 102 19 50 61 25C107-2 162 9 190 38L205 59L187 44L200 60L182 46L196 63Z"/>
+  <path d="M210 108C229 148 210 194 173 215C199 195 218 164 215 134ZM41 58C25 78 19 108 25 138C17 116 20 82 41 58ZM46 170C70 205 110 216 149 207C111 224 66 209 46 170Z"/>
+  <g fill="none" stroke="black" stroke-linecap="round">
+    <path d="M199 48C157 -3 82 -4 36 42C2 76-5 125 12 162" stroke-width="1.7" stroke-dasharray="178 6 39 4"/>
+    <path d="M43 155C24 111 40 70 75 48C108 28 151 28 181 52" stroke-width="2.5" stroke-dasharray="51 4 98 7"/>
+    <path d="M33 177C59 223 117 245 169 223M194 49L207 68M185 48L198 65" stroke-width="1.4"/>
+  </g>
+</svg>
